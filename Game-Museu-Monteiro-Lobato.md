@@ -1,6 +1,6 @@
 # Doumentação
 
-## # Especificações
+## Especificações
 
-## # Créditos
+## Créditos
 
